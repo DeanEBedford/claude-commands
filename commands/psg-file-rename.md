@@ -30,3 +30,13 @@ Example: `2025 0927 SuperUltra VT3BWP2W-0001 10-27.pdf`
 - For currency amounts, just use the numeric value without currency symbol
 - If multiple currencies are present, use the primary/total amount
 - Handle spaces in filenames carefully by using quotes in bash commands
+
+## Vendor-Specific Rules
+
+### PairDomains
+For PairDomains invoices, include the domain name being renewed between the Invoice# and the Amount:
+`YYYY MMDD PairDomains <Invoice#> <domain-name> <Amount> <Currency>.pdf`
+
+Example: `2026 0106 PairDomains 1274601 entertaininginformation-com 25-64 USD.pdf`
+
+Replace dots in domain names with hyphens (e.g., `example.com` becomes `example-com`).
